@@ -15,7 +15,7 @@ The server exposes issued building permits from 19 Canadian cities, federal corp
 
 Each tool runs one of the public [Apify](https://apify.com/loudtzu) Actors **on your own Apify account**, using your `APIFY_TOKEN`. You pay Apify directly at the Actor's pay-per-event price (listed below and in every tool description). This server adds no fee of its own.
 
-[npm package](https://www.npmjs.com/package/loudtzu-actors-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.travisjmurphy/loudtzu-actors-mcp)
+[npm package](https://www.npmjs.com/package/loudtzu-actors-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/?q=io.github.travisjmurphy/loudtzu-actors-mcp) · [Serverdex](https://serverdex.io/server/io-github-travisjmurphy-loudtzu-actors-mcp)
 
 > Not affiliated with or endorsed by Apify, Best Buy, Loblaw Companies, Shopify, WooCommerce/Automattic, or any government body. Government data comes from official open-data portals under their open licences.
 
